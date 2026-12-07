@@ -1,14 +1,5 @@
 [
-  {
-    "name": "Need Cash Urgently? Apply Now!",
-    "rating": 5,
-    "odobrenie": "High",
-    "age": "18 years and older",
-    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/moneyhello.png",
-    "sum_one": "R 500 - R 75,000",
-    "url": "https://track-pdlp.com/h/1ru16af9859224aa7?subid=za1"
-  },
- {
+{
     "name": "Unexpected Bills? Find Cash Loans!",
     "rating": 5,
     "odobrenie": "High",
@@ -34,6 +25,15 @@
     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/dengoza.png",
     "sum_one": "R 500 - R 180,000",
     "url": "https://track-pdlp.com/h/1s196af9853d6c76b?subid=za1"
+  },
+  {
+    "name": "Need Cash Urgently? Apply Now!",
+    "rating": 5,
+    "odobrenie": "High",
+    "age": "18 years and older",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/moneyhello.png",
+    "sum_one": "R 500 - R 75,000",
+    "url": "https://track-pdlp.com/h/1ru16af9859224aa7?subid=za1"
   },
 {
     "name": "Need Money Today? Apply Online!",
