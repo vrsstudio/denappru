@@ -1,6 +1,17 @@
 [
 
 {
+    "badge": "0% переплаты первый месяц",
+ "company_name": "Быстроденьги",
+    "company_full": "Быстроденьги",
+"percent": "от 0,01% в день",
+    "time": "до 25 минут",
+             "logo": "https://raw.githubusercontent.com/alexofyou/images/main/bb.png",
+           "loan_amount": "до 25 000 руб",
+         "url": "https://go.leadgid.ru/click/806cdaf9-8e6b-494e-beca-2698c58158fe?p=adnetwork&aff_sub=diorsz"
+    },
+
+{
     "badge": "Деньги без ожидания",
  "company_name": "Займер",
     "company_full": "Займер",
@@ -8,25 +19,27 @@
     "time": "до 15 минут",
 
   "logo": "https://raw.githubusercontent.com/alexofyou/images/main/zzazm.png",
-           "loan_amount": "до 35 000 руб",
+           "loan_amount": "до 30 000 руб",
          "url": "https://go.leadgid.ru/click/76c9646b-6574-4d42-a17c-41491a0c27bb?p=adnetwork&aff_sub=diorsz"
     },
 
 
 
+{
+"badge": "0% переплаты первый месяц",
+ "company_name": "Турбозайм",
+    "company_full": "Турбозайм",
+"percent": "от 0,1% в день",
+    "time": "до 20 минут",
+"logo": "https://raw.githubusercontent.com/alexofyou/images/main/turbo.jpg",   
 
+"loan_amount": "до 50 000 руб",
 
+ "url": "https://go.leadgid.ru/click/89c19133-0550-43c2-bdcd-bbaa53d06187?p=adnetwork&aff_sub=diorsz"
+}
 
- {
-    "badge": "0% переплаты первый месяц",
- "company_name": "Быстроденьги",
-    "company_full": "Быстроденьги",
-"percent": "от 0,01% в день",
-    "time": "до 25 минут",
-             "logo": "https://raw.githubusercontent.com/alexofyou/images/main/bb.png",
-           "loan_amount": "до 20 000 руб",
-         "url": "https://go.leadgid.ru/click/806cdaf9-8e6b-494e-beca-2698c58158fe?p=adnetwork&aff_sub=diorsz"
-    },
+,
+
 
 
 {
@@ -41,6 +54,25 @@
 
  "url": "https://go.leadgid.ru/click/10aa87d8-41ac-43c7-86de-a65c4cb4d237?p=adnetwork&aff_sub=diorsz"
 }
+
+
+,
+
+
+{
+"badge": "Онлайн за 15 минут",
+ "company_name": "Platiza",
+    "company_full": "Platiza",
+"percent": "от 0,01% в день",
+    "time": "до 15 минут",
+"logo": "https://raw.githubusercontent.com/vipstatustoyou/images/refs/heads/main/platiz.png"",   
+
+"loan_amount": "до 100 000 руб",
+
+ "url": "https://leadlane.ru/click/671f3273394907cda8477dd8add424c9?aff_sub1=diorsz"
+}
+
+
 ,
 
 
@@ -109,20 +141,7 @@
     },
 
 
- {
-"badge": "0% переплаты первый месяц",
- "company_name": "Турбозайм",
-    "company_full": "Турбозайм",
-"percent": "от 0,1% в день",
-    "time": "до 20 минут",
-"logo": "https://raw.githubusercontent.com/alexofyou/images/main/turbo.jpg",   
-
-"loan_amount": "до 50 000 руб",
-
- "url": "https://go.leadgid.ru/click/89c19133-0550-43c2-bdcd-bbaa53d06187?p=adnetwork&aff_sub=diorsz"
-}
-
-,
+ 
 
 
 {
@@ -258,7 +277,10 @@
 
  "url": "https://pxl.leads.su/click/474d081f8d44e4c47f89278fc7addcb0?aff_sub1=diorsz&erid=2W5zFHHkYTA"
 }
+
+
 ,
+
 {
 "badge": "Честные условия",
  "company_name": "boostra",
@@ -271,5 +293,18 @@
 
  "url": "https://pxl.leads.su/click/ab84af0b6a25da159e6db8927cd34a51?aff_sub1=diorsz&erid=2W5zFHyoEoJ"
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ]
